@@ -258,7 +258,7 @@ class AppTitle extends HTMLElement {
         <div class="modal-section">
           <h3>📖 About</h3>
           <p>
-            Decent Calendar is a fully decentralized scheduling dApp built on Ethereum/Polygon.
+            Decent Calendar is a fully decentralized scheduling dApp built on Base.
             Book, mint, and manage time-slot NFTs — pay with crypto, PayPal, or card. All
             event data is stored on-chain and pinned to IPFS for true data sovereignty.
           </p>
@@ -269,9 +269,9 @@ class AppTitle extends HTMLElement {
           <ol class="steps">
             <li><strong>Connect your wallet</strong> — Click "Connect Wallet" in the top-right corner and approve the MetaMask popup. Your address will appear once connected.</li>
             <li><strong>Connect to IPFS</strong> — Click the IPFS status indicator (top-left). Enter your web3.storage email and confirm the link sent to your inbox.</li>
-            <li><strong>Add an event</strong> — Click the <strong>+</strong> button or click any open timeslot on the calendar. Fill in the title, start/end times, hourly rate (POL), and choose Public or Private. Hit <em>Add Event</em>.</li>
+            <li><strong>Add an event</strong> — Click the <strong>+</strong> button or click any open timeslot on the calendar. Fill in the title, start/end times, hourly rate, and choose Public or Private. Hit <em>Add Event</em>.</li>
             <li><strong>Mint a timeslot NFT</strong> — Right-click an event you own and select <em>Mint Timeslot</em>. Confirm the on-chain transaction in MetaMask. The metadata is pinned to IPFS automatically.</li>
-            <li><strong>Book a timeslot</strong> — Click any public event to open the booking panel. Choose your payment method: 💎 crypto (POL/ETH), 🅿️ PayPal, or 💳 card.</li>
+            <li><strong>Book a timeslot</strong> — Click any public event to open the booking panel. Choose your payment method: 💎 crypto on Base, 🅿️ PayPal, or 💳 card.</li>
             <li><strong>Start a P2P meeting</strong> — After a booking is confirmed, click <em>Join Meeting</em> on the event to open a live PeerJS video room shared with the host.</li>
             <li><strong>Confirm &amp; release funds</strong> — As the calendar owner, open the event after a meeting and click <em>Confirm &amp; Release Funds</em> to finalize the smart contract payment.</li>
           </ol>
@@ -284,7 +284,7 @@ class AppTitle extends HTMLElement {
             <li>📦 IPFS / web3.storage pinning</li>
             <li>🪙 Time-slot NFT minting</li>
             <li>🤝 P2P video via PeerJS</li>
-            <li>💎 Crypto payments (POL/ETH)</li>
+            <li>💎 Crypto payments on Base</li>
             <li>🅿️ PayPal &amp; card checkout</li>
             <li>📅 FullCalendar integration</li>
             <li>🔐 Private &amp; public events</li>

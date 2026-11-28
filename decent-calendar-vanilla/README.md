@@ -7,7 +7,7 @@
 
 ## 1. Project Vision
 
-DecentCalendar is a decentralized alternative to Calendly. Instead of a company owning your availability data, your **wallet address** is your public calendar URL. Anyone can look you up, see your public timeslots, and book you — paying in crypto (POL/ETH) held in escrow until you confirm the appointment.
+DecentCalendar is a decentralized alternative to Calendly. Instead of a company owning your availability data, your **wallet address** is your public calendar URL. Anyone can look you up, see your public timeslots, and book you — paying in crypto on Base held in escrow until you confirm the appointment.
 
 Key principles:
 - **No sign-up, no account** — connect your MetaMask wallet and you're in
@@ -51,7 +51,7 @@ Browser
   │   ├── components/
   │   │   ├── Header.js         → <app-header> (shadow DOM, composes ipfs-status/app-title/wallet-connect)
   │   │   ├── AppTitle.js       → <app-title> (shadow DOM, title + subtitle)
-  │   │   ├── WalletConnect.js  → <wallet-connect> (shadow DOM, MetaMask + Polygon network check)
+  │   │   ├── WalletConnect.js  → <wallet-connect> (legacy, not loaded; the shared DecentHead header connects Base wallets)
   │   │   ├── IPFSStatus.js     → <ipfs-status> (shadow DOM, w3up connection, CID import UI)
   │   │   ├── IPFSWaitingModal.js → <waiting-modal> (shadow DOM, email-auth flow modal)
   │   │   └── Calendar.js       → <decent-calendar> (light DOM, orchestrator, FullCalendar init)
@@ -164,7 +164,7 @@ The IPFS CID is used as the `tokenURI` for the NFT (`ipfs://<CID>`).
 
 ### `TimeslotNFT.sol` (ERC-721)
 
-Deployed to Polygon. Each minted token represents one bookable timeslot.
+Legacy prototype: the earlier Polygon target is retired; Base is the current home (TimeslotNFT Base deployment pending). Each minted token represents one bookable timeslot.
 
 **Key functions:**
 | Function | Description |
@@ -222,7 +222,7 @@ Handles escrow booking without a middleman.
 
 ### Prerequisites
 - A modern browser with [MetaMask](https://metamask.io/) installed
-- Polygon wallet with some POL for gas (if using on-chain features)
+- A wallet on Base (chain ID 8453) with a little ETH for gas (if using on-chain features)
 - A free [web3.storage](https://web3.storage/) account for IPFS uploads
 
 ### Run locally
@@ -298,7 +298,10 @@ cd decent-calendar-vanilla/contracts
 npx hardhat compile
 ```
 
-### Deploy to Polygon Amoy testnet
+### Legacy: Polygon Amoy testnet (retired)
+
+The Amoy flow below is retired history. Everything now targets Base; see the root README for current Base deployments.
+
 ```bash
 npx hardhat run scripts/deploy.js --network amoy
 ```
@@ -318,7 +321,7 @@ console.log('TimeslotNFT:', await nft.getAddress());
 console.log('TimeslotMarket:', await market.getAddress());
 ```
 
-Get Amoy testnet POL at [faucet.polygon.technology](https://faucet.polygon.technology/).
+The Amoy faucet and POL gas instructions are retired.
 
 ---
 
@@ -327,7 +330,7 @@ Get Amoy testnet POL at [faucet.polygon.technology](https://faucet.polygon.techn
 | Version | Features |
 |---------|----------|
 | **v0.1** (current) | Wallet connect, localStorage events, IPFS upload, PeerJS meetings |
-| **v0.2** | Contract deployment to Amoy testnet, full booking/confirm flow |
+| **v0.2** | Contract deployment on Base (earlier Amoy plan retired), full booking/confirm flow |
 | **v0.3** | Stripe card payments, PayPal integration |
 | **v0.4** | ENS name resolution (`vitalik.eth` → calendar) |
 | **v0.5** | IPFS CID index per wallet address (replace localStorage) |
