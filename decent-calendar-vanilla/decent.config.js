@@ -34,7 +34,7 @@ window.DECENT_CONFIG = {
     { symbol: '♫', label: 'DecentBusking', url: 'https://thejollylama.github.io/DecentBusking/' },
     { symbol: '✺', label: 'BigNuten', url: 'https://thejollylama.github.io/BigNuten_Vanilla/' },
     { symbol: '❦', label: 'DecentCanopy', url: 'https://thejollylama.github.io/DecentCanopy/' },
-    { symbol: '⌘', label: 'Planning Office', url: 'https://a-decent-agency.github.io/?site=PVTI_lADODD7ovc4Bn91hzhELHuo' },
+    { symbol: '⌘', label: 'Planning Office', url: 'https://decentagency.space/?site=PVTI_lADODD7ovc4Bn91hzhELHuo' },
   ],
   tokenAddress: '',
   appointments: { address: '0xa61869FD9C4376fF1DA9E7dF48b5Ba746d4bD048', runtimeCodeHash: '0xe55c66a2ec61774dd202696072c6c35b5ad0395eca6238fac6cdfd47b9dedc5c', writesEnabled: true },
